@@ -33,4 +33,4 @@ Pull Requestは受け付けていません。
 個人的には読みやすいと思っています。
 
 - Install: `vp dlx skills add AXT-AyaKoto/agent-skills --skill write-human-friendly-explainer-docs`
-- Token Count: 1,430 tokens (GPT-4o〜6) / 1,514 tokens (Gemini 4)
+- Token Count: 1,433 tokens (GPT-4o〜6) / 1,518 tokens (Gemini 4)
