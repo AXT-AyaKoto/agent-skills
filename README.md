@@ -15,7 +15,7 @@ This is released under [the MIT License](./LICENSE).
 [`skills` CLI](https://github.com/vercel-labs/skills)でインストールできると思います。
 
 ```sh
-vp dlx skills add AXT-AyaKoto/agent-skills --skill <skill-name>
+vp dlx skills add AXT-AyaKoto/agent-skills
 ```
 
 ## Contribution
@@ -27,4 +27,10 @@ Pull Requestは受け付けていません。
 
 ## Skills' Introduction
 
-(まだないよ〜)
+### write-human-friendly-explainer-docs
+
+技術記事・仕様書・設計書など、「人間が読む説明系文章」の書き方のクセを綾坂ことに少し似せます。  
+個人的には読みやすいと思っています。
+
+- Install: `vp dlx skills add AXT-AyaKoto/agent-skills --skill write-human-friendly-explainer-docs`
+- Token Count: 1,430 tokens (GPT-4o〜6) / 1,514 tokens (Gemini 4)
