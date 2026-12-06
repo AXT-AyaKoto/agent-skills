@@ -1,6 +1,6 @@
 ---
 name: write-human-friendly-explainer-docs
-description: Use this skill when you (re)write technical explainers, tutorials, design docs, and specifications with low cognitive load and clear mental-model progression.
+description: (Re)write technical explainers, tutorials, design docs, and specifications with low cognitive load and clear mental-model progression.
 ---
 
 # write-human-friendly-exprainer-docs
