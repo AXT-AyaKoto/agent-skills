@@ -36,7 +36,7 @@ GitHubを使いたいならGitHub `gh` CLIを使え！というSkillです。
 - Install: `vp dlx skills add AXT-AyaKoto/agent-skills --skill use-github-cli`
 - Token Count: 974 tokens (GPT-4o〜6) / 1,018 tokens (Gemini 4) / 1,438 tokens (Claude 4.7〜5)
 
-### write-human-friendly-explainer-docs
+### `write-human-friendly-explainer-docs`
 
 技術記事・仕様書・設計書など、「人間が読む説明系文章」の書き方を綾坂ことのそれに少し似せるためのSkillです。
 
