@@ -7,7 +7,7 @@
 2026- (c) Ayasaka-Koto.  
 This is released under [the MIT License](./LICENSE).
 
-> [!INFO]
+> [!NOTE]
 > Skillsの文章自体はMIT Licenseですが、そのSkillsを使って作成されたものについては著作権・著作隣接権の行使を行いません。ご利用は自由にどうぞ。
 
 ## Usage
