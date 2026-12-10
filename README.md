@@ -28,7 +28,8 @@ Pull Requestは受け付けていません。
 
 ## Skills' Introduction
 
-トークン数は「GPT-4o〜6 / Gemini 4 / Claude 4.7〜5」の順で掲載しています。計測は[トークナイザー実験場 (ImosLab)](https://imoz.jp/tokenizer/index.html)・[Google AI Studio](https://aistudio.google.com/)を使用しています。
+トークン数は「GPT-4o〜6 / Gemini 4 / Claude 4.7〜5」の順で掲載しています。  
+計測は[トークナイザー実験場 (ImosLab)](https://imoz.jp/tokenizer/index.html)・[Google AI Studio](https://aistudio.google.com/)を使用しています。
 
 | name | 雑説明 | トークン数 |
 |:----:|:----|:----:|
