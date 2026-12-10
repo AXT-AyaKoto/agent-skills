@@ -4,11 +4,11 @@
 
 ## License
 
-2026- (c) Ayasaka-Koto.  
-This is released under [the MIT License](./LICENSE).
+2026- copyright (c) Ayasaka-Koto.  
+This is released under the [BSD Zero Clause License](./LICENSE).
 
 > [!NOTE]
-> Skillsの文章自体はMIT Licenseですが、そのSkillsを使って作成されたものについては著作権・著作隣接権の行使を行いません。ご利用は自由にどうぞ。
+> Skillsを使って作成されたものに対する著作権・著作隣接権の行使は行いません。ご利用は自由にどうぞ。
 
 ## Usage
 
