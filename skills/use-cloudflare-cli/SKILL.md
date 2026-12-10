@@ -37,3 +37,7 @@ Results are JSON on stdout; status messages and errors go to stderr, so piping t
 - Lists print one JSON array page; paging options differ per command — check `--help`.
 - Raw content such as an R2 object goes to stdout unchanged. Redirect it to a file.
 - A failed command exits with a non-zero status and prints the error to standard error.
+
+## Tips
+
+- You can check your current authentication status using `cf auth whoami`. If an operation requires authentication but no credentials are found, please ask the user to authenticate by running `cf auth login`.
