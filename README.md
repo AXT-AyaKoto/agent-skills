@@ -33,6 +33,7 @@ Pull Requestは受け付けていません。
 
 | name | 雑説明 | トークン数 |
 |:----:|:----|:----:|
+| `create-slides-using-presen-it` | [AyaExpTech Presen'it!](https://github.com/AXT-Studio/presen-it)でスライドを作る方法を教える | 1291 / 1387 / 2011 |
 | `use-cloudflare-cli` | `cf` CLIでCloudflareを触れることを教える | 570 / 630 / 857 |
 | `use-github-cli` | `gh` CLIでGitHubを触れることを教える | 990 / 1,035 / 1,465 |
 | `write-human-friendly-explainer-docs` | 人間が読む説明系文章の書き方を綾坂ことに寄せる | 1,428 / 1,513 / 2,278 |
