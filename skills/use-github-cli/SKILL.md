@@ -45,4 +45,5 @@ You can work with issues using the `gh issue` subcommand.
     - The `{owner}/{repo}` placeholder will be filled in; however, specify it explicitly if you want determinism.
     - Review-thread comments on a PR: `gh api repos/{owner}/{repo}/pulls/{n}/comments` (`gh pr view --comments` shows issue-level comments only).
     - You can also use arbitrary GraphQL: `gh api graphql -f query='...' -F var=value`.
+- Using `gh event listen`, you can monitor Pull Request events without polling.
 - Use `gh <command> <subcommand> --help` for more information about a command.
